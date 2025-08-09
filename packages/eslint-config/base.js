@@ -22,6 +22,18 @@ export const config = [
     },
   },
   {
+    languageOptions: {
+      parserOptions: {
+        ecmaVersion: "latest",
+        sourceType: "module",
+        ecmaFeatures: {
+          jsx: true,
+        },
+        project: false,
+      },
+    },
+  },
+  {
     plugins: {
       onlyWarn,
     },

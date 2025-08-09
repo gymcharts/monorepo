@@ -18,5 +18,10 @@
   "packageManager": "pnpm@9.0.0",
   "engines": {
     "node": ">=22"
+  },
+  "dependencies": {
+    "expo": "53.0.20",
+    "expo-image": "2.4.0",
+    "expo-router": "5.1.4"
   }
 }
